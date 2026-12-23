@@ -1,0 +1,96 @@
+{
+  "official": {
+    "fallback": "e,e",
+    "train_keys": 526,
+    "augmented_keys": 672,
+    "all": {
+      "n": 1000,
+      "d4_hits": 1000,
+      "majority": {
+        "correct": 81,
+        "accuracy": 0.081
+      },
+      "nb": {
+        "correct": 74,
+        "accuracy": 0.074
+      },
+      "nb_roles": {
+        "correct": 195,
+        "accuracy": 0.195
+      },
+      "lookup": {
+        "correct": 791,
+        "accuracy": 0.791
+      },
+      "lookup_d4": {
+        "correct": 1000,
+        "accuracy": 1.0
+      }
+    },
+    "seen": {
+      "n": 778,
+      "d4_hits": 778,
+      "majority": {
+        "correct": 68,
+        "accuracy": 0.08740359897172237
+      },
+      "nb": {
+        "correct": 66,
+        "accuracy": 0.08483290488431877
+      },
+      "nb_roles": {
+        "correct": 160,
+        "accuracy": 0.20565552699228792
+      },
+      "lookup": {
+        "correct": 778,
+        "accuracy": 1.0
+      },
+      "lookup_d4": {
+        "correct": 778,
+        "accuracy": 1.0
+      }
+    },
+    "unseen": {
+      "n": 222,
+      "d4_hits": 222,
+      "majority": {
+        "correct": 13,
+        "accuracy": 0.05855855855855856
+      },
+      "nb": {
+        "correct": 8,
+        "accuracy": 0.036036036036036036
+      },
+      "nb_roles": {
+        "correct": 35,
+        "accuracy": 0.15765765765765766
+      },
+      "lookup": {
+        "correct": 13,
+        "accuracy": 0.05855855855855856
+      },
+      "lookup_d4": {
+        "correct": 222,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "grouped_cv": {
+    "orbits": 87,
+    "fold_sizes": [
+      177,
+      208,
+      190,
+      218,
+      207
+    ],
+    "correct": {
+      "majority": 75,
+      "nb": 81,
+      "nb_roles": 163,
+      "lookup": 75,
+      "lookup_d4": 75
+    }
+  }
+}

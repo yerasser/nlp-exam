@@ -1,0 +1,36 @@
+{
+  "literal": {
+    "seen_test": 0,
+    "unique_test": 1000,
+    "unique_train": 1000,
+    "unseen_test": 1000
+  },
+  "map_with_directions": {
+    "seen_test": 778,
+    "unique_test": 529,
+    "unique_train": 526,
+    "unseen_test": 222
+  },
+  "test": {
+    "answers": {
+      "e,e": 81,
+      "e,n": 88,
+      "e,s": 79,
+      "n,e": 85,
+      "n,n": 92,
+      "n,w": 92,
+      "s,e": 83,
+      "s,s": 71,
+      "s,w": 93,
+      "w,n": 80,
+      "w,s": 90,
+      "w,w": 66
+    },
+    "examples": 1000,
+    "facts_per_story": {
+      "5": 1000
+    }
+  },
+  "topology": {
+    "seen_test": 1000,
+    "unique_test": 9,

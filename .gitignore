@@ -2,4 +2,3 @@ babi.tar.gz
 __pycache__/
 .venv/
 *.part
-README.md

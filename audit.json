@@ -34,3 +34,27 @@
   "topology": {
     "seen_test": 1000,
     "unique_test": 9,
+    "unique_train": 9,
+    "unseen_test": 0
+  },
+  "train": {
+    "answers": {
+      "e,e": 92,
+      "e,n": 91,
+      "e,s": 85,
+      "n,e": 79,
+      "n,n": 85,
+      "n,w": 86,
+      "s,e": 83,
+      "s,s": 79,
+      "s,w": 87,
+      "w,n": 70,
+      "w,s": 84,
+      "w,w": 79
+    },
+    "examples": 1000,
+    "facts_per_story": {
+      "5": 1000
+    }
+  }
+}

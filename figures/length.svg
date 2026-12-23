@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 233" width="900" height="233" font-family="Arial, sans-serif" fill="#172b41">
+<title>Перенос с двух шагов на более длинные маршруты</title>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<text x="24" y="34" font-size="23" font-weight="bold">Перенос с двух шагов на более длинные маршруты</text>
+<rect x="24" y="56" width="15" height="15" fill="#2854a1"/>
+<text x="47" y="70" font-size="17">BFS без ориентации</text>
+<rect x="395" y="56" width="15" height="15" fill="#00796b"/>
+<text x="418" y="70" font-size="17">BFS + MLP</text>
+<text x="24" y="119" font-size="18">3 шага · 7106 вопросов</text>
+<rect x="264" y="94" width="532" height="15" fill="#e4eaf2"/>
+<rect x="264" y="94" width="93.13" height="15" fill="#2854a1"/>
+<text x="875" y="108" text-anchor="end" font-size="17">17,5%</text>
+<rect x="264" y="117" width="532" height="15" fill="#e4eaf2"/>
+<rect x="264" y="117" width="532.00" height="15" fill="#00796b"/>
+<text x="875" y="131" text-anchor="end" font-size="17">100,0%</text>
+<text x="24" y="183" font-size="18">4 шага · 1940 вопросов</text>
+<rect x="264" y="158" width="532" height="15" fill="#e4eaf2"/>
+<rect x="264" y="158" width="60.88" height="15" fill="#2854a1"/>
+<text x="875" y="172" text-anchor="end" font-size="17">11,4%</text>
+<rect x="264" y="181" width="532" height="15" fill="#e4eaf2"/>
+<rect x="264" y="181" width="532.00" height="15" fill="#00796b"/>
+<text x="875" y="195" text-anchor="end" font-size="17">100,0%</text>
+</svg>

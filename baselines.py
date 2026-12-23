@@ -108,23 +108,28 @@ def orbit(x):
     return min(signature(transform(x, m)) for m in symmetries())
 
 
-def grouped_cv(train, k=5):
-    """Hold out whole symmetry orbits using only the training split."""
+def grouped_splits(train, k=5):
     keys = [orbit(replace(x, answer="", support=())) for x in train]
     folds = {key: i % k for i, key in enumerate(sorted(set(keys)))}
-    correct = Counter()
-    sizes = []
     for fold in range(k):
         fit, held = [], []
         for key, row in zip(keys, train):
             (held if folds[key] == fold else fit).append(row)
+        yield fit, held
+
+
+def grouped_cv(train, k=5):
+    """Hold out whole symmetry orbits using only the training split."""
+    correct = Counter()
+    sizes = []
+    for fit, held in grouped_splits(train, k):
         scores = evaluate(fit, held)["all"]
         if scores["d4_hits"]:
             raise ValueError("Symmetry leakage across folds")
         sizes.append(len(held))
         correct.update({name: score["correct"] for name, score in scores.items()
                         if isinstance(score, dict)})
-    return dict(orbits=len(folds), fold_sizes=sizes, correct=dict(correct))
+    return dict(orbits=len({orbit(x) for x in train}), fold_sizes=sizes, correct=dict(correct))
 
 
 if __name__ == "__main__":
